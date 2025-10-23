@@ -17,76 +17,75 @@ export interface Project {
 export const projects: Project[] = [
   {
     id: 1,
-    title: "FinanceFlow Mobile App",
-    category: "Mobile App Design",
-    description: "A comprehensive personal finance management app with AI-powered insights",
-    image: "https://images.unsplash.com/photo-1629697776809-f37ceac39e77?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2JpbGUlMjBhcHAlMjBtb2NrdXB8ZW58MXx8fHwxNzYwNDA0MzcwfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    title: "Event Management",
+    category: "Web App / UI/UX Design",
+    description: "Designing a web-based event management system for DPMPTSP, from user flows to high-fidelity prototypes.",
+    image: "Public/Assets/Images/Projects/EventManagementCover.png",
     additionalImages: [
-      "https://images.unsplash.com/photo-1551650975-87deedd944c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2JpbGUlMjBhcHAlMjBpbnRlcmZhY2V8ZW58MXx8fHwxNzYwNTA1MTgzfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhcHAlMjB3aXJlZnJhbWUlMjBkZXNpZ258ZW58MXx8fHwxNzYwNTA1MTgzfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-    ],
+      "Public/Assets/Images/Projects/EventManagement/Dashboard.png",
+      "Public/Assets/Images/Projects/EventManagement/Homepage2.png",
+   ],
     fullDescription:
-      "FinanceFlow is a mobile application designed to help users take control of their personal finances through intuitive tracking, budgeting, and AI-powered insights. The app simplifies complex financial data into actionable information.",
+      "An academic project focused on designing a comprehensive event management system. The system was designed to handle participant registration, QR code-based check-in, and provide real-time attendance tracking.",
     challenge:
-      "Users found existing finance apps overwhelming with too many features and complex interfaces. They needed a solution that was simple yet powerful enough to handle their financial tracking needs.",
+      "Designing a single platform to serve two very different user flows (event administrators and attendees) with unique needs, while also ensuring the on-site check-in process was fast and efficient to prevent queuing.",
     solution:
-      "We created a clean, card-based interface with a focus on visual data representation. The design prioritizes the most important information while keeping advanced features accessible but not intrusive.",
+      "I conducted an in-depth user flow analysis to map out every scenario. Based on this analysis, I developed an interactive high-fidelity prototype in Figma that prioritized ease of navigation and clarity of information for both the admin dashboard and the attendee interface.",
     results: [
-      "95% user satisfaction rate in initial testing",
-      "40% increase in daily active users compared to previous version",
-      "Average session time increased by 3 minutes",
-      "Featured in App Store as 'App of the Day'",
+      "Delivered a high-fidelity prototype ready for developer hand-off.", 
+      "Designed an efficient and intuitive QR code-based registration and check-in module.",
+      "Outlined an attendance tracking system designed for real-time monitoring.", 
     ],
-    tools: ["Figma", "Principle", "Adobe Illustrator", "Maze"],
+    tools: ["Figma"],
     year: "2024",
-    link: "#",
+    link: "https://www.figma.com/design/uG3bbtOOW9QeGpTyJr88iJ/Event-Management?node-id=60-36&t=OgKvv1JXLiub9T5T-1",
   },
   {
     id: 2,
-    title: "CloudSync Dashboard",
-    category: "Web Application",
-    description: "Enterprise dashboard for cloud infrastructure management and monitoring",
-    image: "https://images.unsplash.com/photo-1757310998437-b2e8a7bd2e97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtaW5pbWFsJTIwaW50ZXJmYWNlJTIwZGVzaWdufGVufDF8fHx8MTc2MDQxNzkwOHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    title: "Periodic Salary Increase Application",
+    category: "Web App / UI/UX & Front-End",
+    description: "Developed the UI/UX and front-end implementation for automating the periodic salary increase process at DPMPTSP West Java.",
+    image:       "Public/Assets/Images/Projects/KGBCover.png",
     additionalImages: [
-      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkYXNoYm9hcmQlMjBhbmFseXRpY3N8ZW58MXx8fHwxNzYwNTA1MTgzfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-      "https://images.unsplash.com/photo-1557804506-669a67965ba0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx1c2VyJTIwaW50ZXJmYWNlJTIwbW9ja3VwfGVufDF8fHx8MTc2MDUwNTE4M3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-    ],
+      "Public/Assets/Images/Projects/KGB/Dashboard.png",
+      "Public/Assets/Images/Projects/KGB/Staff2.png",
+          ],
     fullDescription:
-      "CloudSync is a comprehensive dashboard that allows DevOps teams to monitor, manage, and optimize their cloud infrastructure across multiple providers. The platform brings together data from AWS, Azure, and Google Cloud into one unified interface.",
+      "As part of an internship program, I directly contributed to developing a web application to manage and automate the periodic salary increase process for civil servants. I was responsible for both UI/UX design and front-end development.",
     challenge:
-      "DevOps teams were struggling with fragmented tools and inconsistent interfaces across different cloud providers. They needed a single source of truth that could handle complex data visualization while remaining easy to navigate.",
+      "The existing bureaucratic process was manual, time-consuming, and prone to errors. The challenge was to translate these complex business requirements from stakeholder interviews into a digital interface that was clear, functional, and easy for internal staff to use.",
     solution:
-      "We designed a modular dashboard system with customizable widgets and a dark mode interface optimized for long working sessions. The design system was built to scale with new features and integrations.",
+      "I was involved in the full cycle: from conducting stakeholder interviews to understand needs, translating them into wireframes and user flows, and implementing the designs into front-end code. I also performed iterative prototyping, gathered user feedback, and refined workflows to ensure maximum usability.",
     results: [
-      "Reduced average task completion time by 60%",
-      "Increased team productivity by 35%",
-      "99.9% uptime monitoring accuracy",
-      "Adopted by Fortune 500 companies",
+      "Successfully developed and implemented a functional user interface for the automation system.", 
+      "Improved system clarity and usability through multiple cycles of feedback and design iteration.", 
+      "Collaborated effectively with cross-functional teams to ensure alignment between design and technical functionality.",
     ],
-    tools: ["Figma", "Framer", "After Effects", "UserTesting"],
+    tools: ["Figma", "React", "", ""],
     year: "2024",
     link: "#",
   },
   {
     id: 3,
-    title: "MindfulMe Wellness Platform",
-    category: "Product Design",
-    description: "Holistic wellness platform focused on mental health and meditation",
-    image: "https://images.unsplash.com/photo-1750056393331-82e69d28c9d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjbGVhbiUyMHdlYnNpdGUlMjBkZXNpZ258ZW58MXx8fHwxNzYwNTAyODQzfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    title: "KeuRTa - Neighborhood Budgeting App",
+    category: "Web App / UI/UX & Front-End",
+    description: "Designed and built a community-focused web app for transparent neighborhood (RT/RW) financial management.",
+    image:       "Public/Assets/Images/Projects/KeurtaCover.png",
     additionalImages: [
-      "https://images.unsplash.com/photo-1506126613408-eca07ce68773?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtZWRpdGF0aW9uJTIwYXBwJTIwaW50ZXJmYWNlfGVufDF8fHx8MTc2MDUwNTE4M3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+      "Public/Assets/Images/Projects/Keurta/Dashboard.png",
+      "Public/Assets/Images/Projects/Keurta/Transaksi.png",
+    
     ],
     fullDescription:
-      "MindfulMe is a wellness platform that combines meditation, breathing exercises, and mental health resources in one calming, accessible space. The platform was designed to reduce anxiety and promote mindfulness through thoughtful UX.",
+      "KeuRTa was an academic project aimed at empowering neighborhoods (RT/RW) with a digital tool for financial management. The web-based app was designed to increase transparency and simplify budget tracking for community administrators.",
     challenge:
-      "Mental health apps often feel clinical or overwhelming. Users needed a warm, inviting space that felt supportive rather than judgmental, while still providing professional resources.",
+      "Financial management at the neighborhood level is often manual and lacks transparency. The challenge was to create a web-based tool that was extremely easy to use, even for non-technical users, while remaining accurate and informative for all residents.",
     solution:
-      "We created a serene design language with soft colors, gentle animations, and empathetic microcopy. The information architecture was carefully structured to guide users without overwhelming them.",
+      "I designed wireframes and implemented front-end components with a primary focus on user-centered design principles. Priority was given to an intuitive dashboard design that presented financial data clearly and transparently, making it easy for administrators and residents to understand at a glance.",
     results: [
-      "4.8-star rating across app stores",
-      "200,000+ active monthly users",
-      "Average meditation completion rate of 87%",
-      "Winner of Good Design Award 2024",
+      "Produced an intuitive and transparent dashboard design for financial reporting.", //
+      "Implemented functional front-end components based on user-centered design principles.", //
+      "Created an application concept that prioritized ease of use for community financial management.",
     ],
     tools: ["Figma", "Protopie", "Illustrator", "Optimal Workshop"],
     year: "2024",
@@ -94,24 +93,49 @@ export const projects: Project[] = [
   },
   {
     id: 4,
-    title: "ShopLocal Marketplace",
-    category: "E-commerce Platform",
-    description: "Community-driven marketplace connecting local artisans with consumers",
-    image: "https://images.unsplash.com/photo-1721714933699-1a7650a79754?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx1eCUyMGRlc2lnbiUyMHdvcmtzcGFjZXxlbnwxfHx8fDE3NjA0NTU1NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    title: "Try It! - Cooking Recipe Application",
+    category: "Mobile App / UI/UX Design",
+    description: "Designed an interactive, mobile-first application for users to share, save, and browse cooking recipes.",
+    image:       "Public/Assets/Images/Projects/TryItCover.png",
     additionalImages: [
-      "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxlY29tbWVyY2UlMjBzaG9wcGluZ3xlbnwxfHx8fDE3NjA1MDUxODN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+      "Public/Assets/Images/Projects/TryIt/Home.png",
+      "Public/Assets/Images/Projects/TryIt/.png",
     ],
     fullDescription:
-      "ShopLocal is an e-commerce platform that helps local artisans and small businesses reach customers in their community. The platform emphasizes storytelling and personal connections between makers and buyers.",
+      "This academic project focused purely on the UI/UX design for a cooking recipe app. The goal was to create a visually engaging and easy-to-use mobile-first platform where users could not only find recipes but also contribute by submitting their own.",
     challenge:
-      "Small businesses struggled to compete with large e-commerce platforms. They needed a way to showcase their unique stories and build customer relationships, not just sell products.",
+      "The recipe app market is saturated. The challenge was to design an interface that was not only functional for browsing and filtering, but also built a sense of community by encouraging user interaction (like reviews and recipe submissions).",
     solution:
-      "We designed a platform that puts the artisan's story front and center, with rich media galleries, video introductions, and community features. The checkout process was streamlined while maintaining the personal touch.",
+      "I designed a set of interactive components to support key features like search, category filtering, user reviews, and recipe submissions. A strong focus was placed on accessible visual design and responsive layouts [cite: 86], ensuring a seamless mobile-first experience.",
     results: [
-      "1,000+ local artisans onboarded in first 6 months",
-      "Average order value 45% higher than industry standard",
-      "92% seller retention rate",
-      "Expanded to 15 cities nationwide",
+     "Produced a complete and cohesive mobile-first application design.",
+      "Built interactive components to support search, filtering, and review features.",
+      "Applied a strong focus on accessible visual design and responsive layouts.",
+    ],
+    tools: ["Figma",],
+    year: "2023",
+    link: "#",
+  },
+  {
+    id: 5,
+    title: "Case Study: Viu App Redesign",
+    category: "UI/UX Redesign / Case Study",
+    description: "Analyzed and redesigned the Viu app concept to improve content discoverability and visual consistency.",
+    image:       "Public/Assets/Images/Projects/RedesignViuCover.png",
+    additionalImages: [
+      "Public/Assets/Images/Projects/",
+      "Public/Assets/Images/Projects/",
+    ],
+    fullDescription:
+      "This was an academic case study project aimed at identifying usability issues in the existing Viu app  and proposing an improved design solution. The process involved user research and heuristic evaluation.",
+    challenge:
+      "Based on initial research, users struggled with content discoverability and felt the app's navigation was inconsistent. The challenge was to restructure the information flow without altering the core identity of the Viu app.",
+    solution:
+      "I conducted a heuristic evaluation and usability research to identify key user pain points. Based on these findings, I created a redesign concept in Figma that focused on an improved navigation structure and visual hierarchy for better user interaction[cite: 90].",
+    results: [
+      "Identified key usability issues through heuristic evaluation.", //
+      "Created a high-fidelity redesign concept in Figma.", //
+      "Presented a prototype with an improved navigation structure and visual consistency.",
     ],
     tools: ["Figma", "Sketch", "InVision", "Hotjar"],
     year: "2023",

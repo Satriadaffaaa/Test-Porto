@@ -30,18 +30,8 @@ export function ProjectDetail({ project, open, onOpenChange }: ProjectDetailProp
                 {project.category} • {project.year}
               </DialogDescription>
             </div>
-            {project.link && (
-              <a
-                href={project.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-2 text-neutral-600 hover:text-neutral-900 transition-colors"
-              >
-                <span>View Live</span>
-                <ExternalLink size={16} />
-              </a>
-            )}
-          </div>
+
+                </div>
         </DialogHeader>
 
         <div className="mt-6 space-y-8">

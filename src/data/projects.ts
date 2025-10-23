@@ -38,7 +38,7 @@ export const projects: Project[] = [
     ],
     tools: ["Figma"],
     year: "2024",
-    link: "https://www.figma.com/design/uG3bbtOOW9QeGpTyJr88iJ/Event-Management?node-id=60-36&t=OgKvv1JXLiub9T5T-1",
+    link: "",
   },
   {
     id: 2,

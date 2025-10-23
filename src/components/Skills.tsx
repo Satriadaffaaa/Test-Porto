@@ -6,6 +6,10 @@ import {
   Layers,
   Users,
   LucideIcon,
+  Globe,
+  Wrench,
+  Database,
+  UserCog,
 } from "lucide-react";
 
 export function Skills() {
@@ -15,72 +19,65 @@ export function Skills() {
     skills: string[];
   }[] = [
     {
+      category: "Languages",
+      icon: Globe,
+      skills: [
+        "Indonesian",
+        "English",
+      ],
+    },
+    {
+      category: "UI/UX Design",
+      icon: Wrench,
+      skills: [
+        "User Research & Persona Development",
+        "Wireframing & Prototyping (Low to High Fidelity)",
+        "User Flow Mapping",
+        "Design Systems & Style Guides",
+        "Usability Testing & Iterative Design",
+      ],
+    },
+    {
       category: "Design Tools",
       icon: Palette,
       skills: [
         "Figma",
-        "Adobe XD",
-        "Sketch",
         "Adobe Illustrator",
-        "Photoshop",
-        "InVision",
+        "Adobe Photoshop",
+        "Canva",
+        "Frammer",
       ],
     },
     {
-      category: "Prototyping & Animation",
-      icon: Sparkles,
-      skills: [
-        "Protopie",
-        "Principle",
-        "After Effects",
-        "Framer",
-        "Lottie",
-      ],
-    },
-    {
-      category: "Development",
+      category: "Front-End Development",
       icon: Code,
       skills: [
         "HTML & CSS",
-        "React",
+        "Laravel",
         "Tailwind CSS",
         "JavaScript",
-        "Git",
+        "React",
       ],
     },
     {
-      category: "Research & Testing",
-      icon: Search,
+      category: "Database & Backend Basics",
+      icon: Database,
       skills: [
-        "User Interviews",
-        "Usability Testing",
-        "A/B Testing",
-        "Analytics",
-        "Heatmaps",
+        "MySQL",
+        "Basic Database Management & Querying",
       ],
     },
     {
-      category: "Design Process",
-      icon: Layers,
+      category: "Soft Skills",
+      icon: UserCog,
       skills: [
-        "Design Systems",
-        "Wireframing",
-        "Information Architecture",
-        "User Personas",
-        "Journey Mapping",
+        "Team Leadership & Collaboration",
+        "Creative Problem-Solving",
+        "Communication & Coordination",
+        "Documentation & Content Strategy",
       ],
     },
-    {
-      category: "Collaboration",
-      icon: Users,
-      skills: [
-        "Agile/Scrum",
-        "Design Thinking",
-        "Workshop Facilitation",
-        "Stakeholder Management",
-      ],
-    },
-  ];
+      ];
 
   return (
     <section id="skills" className="py-24 px-6 bg-neutral-50">

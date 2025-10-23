@@ -20,7 +20,7 @@ export function Header() {
             onClick={() => scrollToSection("hero")}
             className="transition-opacity hover:opacity-70"
           >
-            Alex Morgan
+            Andhika Satria Daffa
           </button>
 
           {/* Desktop Navigation */}

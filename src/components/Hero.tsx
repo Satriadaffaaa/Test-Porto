@@ -17,9 +17,10 @@ export function Hero() {
               Crafting Digital Experiences That Matter
             </h1>
             <p className="text-neutral-600 mb-8">
-              I'm Alex Morgan, a UI/UX designer passionate about creating intuitive,
-              user-centered digital products. With 5+ years of experience, I transform
-              complex problems into elegant, accessible solutions.
+              I'm Andhika Satria Daffa, concentrate on leveraging the principles of
+                UI/UX design to create intuitive and engaging
+                interfaces. crafting user-centric experiences
+                that transform concepts into reality.
             </p>
             <div className="flex items-center gap-4 flex-wrap">
               <button
@@ -48,8 +49,8 @@ export function Hero() {
             <div className="relative">
               <div className="aspect-square rounded-3xl overflow-hidden bg-neutral-100">
                 <ImageWithFallback
-                  src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBkZXNpZ25lciUyMHBvcnRyYWl0fGVufDF8fHx8MTc2MDUwNDA0Nnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
-                  alt="Alex Morgan - UI/UX Designer"
+                  src="Public/Assets/Images/heroImage.JPG"
+                  alt="Andhika Satria Daffa - UI/UX Designer"
                   className="w-full h-full object-cover"
                 />
               </div>

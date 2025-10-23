@@ -1,32 +1,32 @@
-import { Mail, Linkedin, Github, Twitter } from "lucide-react";
+import { Mail, Linkedin, Github, Twitter, Instagram } from "lucide-react";
 
 export function Contact() {
   const socialLinks = [
     {
       icon: Mail,
       label: "Email",
-      href: "mailto:alex.morgan@example.com",
-      text: "alex.morgan@example.com",
+      href: "#",
+      text: "satriadaffa878@gmail.com",
     },
     {
       icon: Linkedin,
       label: "LinkedIn",
-      href: "https://linkedin.com",
-      text: "linkedin.com/in/alexmorgan",
+      href: "https://www.linkedin.com/in/andhikasatriadaffa",
+      text: "Andhika Satria Daffa",
     },
     {
       icon: Github,
       label: "GitHub",
-      href: "https://github.com",
-      text: "github.com/alexmorgan",
+      href: "https://github.com/Satriadaffaaa",
+      text: "Satriadaffaaa",
     },
     {
-      icon: Twitter,
-      label: "Twitter",
-      href: "https://twitter.com",
-      text: "@alexmorgan",
+      icon: Instagram,
+      label: "Instagram",
+      href: "https://instagram.com/Satriadaffaaa",
+      text: "Satriadaffaaa",
     },
-  ];
+   ];
 
   return (
     <section id="contact" className="py-24 px-6 bg-neutral-50">
@@ -37,7 +37,7 @@ export function Contact() {
           opportunities to be part of your vision. Feel free to reach out!
         </p>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-2xl mx-auto">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-2xl mx-auto justify-content-center">
           {socialLinks.map((link) => (
             <a
               key={link.label}
